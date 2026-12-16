@@ -12338,9 +12338,9 @@
               "none": 0.505
             },
             "mega": {
-              "both": 1.5,
-              "fly": 1.5,
-              "ride": 1.5,
+              "both": 1.51,
+              "fly": 1.51,
+              "ride": 1.51,
               "none": 1.775
             }
           }
@@ -13746,19 +13746,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.29,
+              "both": 0.305,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.69,
+              "both": 0.72,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 2.24,
+              "both": 2.27,
               "fly": null,
               "ride": null,
               "none": null
@@ -20775,22 +20775,22 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.94,
-              "fly": 0.935,
-              "ride": 0.935,
-              "none": 0.93
+              "both": 0.91,
+              "fly": 0.905,
+              "ride": 0.905,
+              "none": 0.9
             },
             "neon": {
-              "both": 3.28,
-              "fly": 3.28,
-              "ride": 3.28,
-              "none": 3.3
+              "both": 3.18,
+              "fly": 3.18,
+              "ride": 3.18,
+              "none": 3.2
             },
             "mega": {
-              "both": 10.95,
-              "fly": 11,
-              "ride": 11,
-              "none": 11.4
+              "both": 10.85,
+              "fly": 10.9,
+              "ride": 10.9,
+              "none": 11.3
             }
           }
         },
@@ -21059,19 +21059,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.26,
+              "both": 0.275,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.84,
+              "both": 0.87,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 2.79,
+              "both": 2.83,
               "fly": null,
               "ride": null,
               "none": null
@@ -22347,19 +22347,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.25,
+              "both": 0.27,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.67,
+              "both": 0.71,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 2.48,
+              "both": 2.53,
               "fly": null,
               "ride": null,
               "none": null
@@ -28808,19 +28808,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.325,
+              "both": 0.34,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.78,
+              "both": 0.81,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 2.625,
+              "both": 2.7,
               "fly": null,
               "ride": null,
               "none": null
@@ -30938,19 +30938,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.0255,
+              "both": 0.025,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.1025,
+              "both": 0.1,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 0.41,
+              "both": 0.4,
               "fly": null,
               "ride": null,
               "none": null
@@ -32500,19 +32500,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.065,
+              "both": 0.07,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.265,
+              "both": 0.28,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 1.08,
+              "both": 1.14,
               "fly": null,
               "ride": null,
               "none": null
@@ -36973,16 +36973,16 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 1.01,
-              "fly": 1.005,
-              "ride": 1.005,
-              "none": 1
+              "both": 0.98,
+              "fly": 0.975,
+              "ride": 0.975,
+              "none": 0.97
             },
             "neon": {
-              "both": 3.5,
-              "fly": 3.5,
-              "ride": 3.5,
-              "none": 3.52
+              "both": 3.4,
+              "fly": 3.4,
+              "ride": 3.4,
+              "none": 3.42
             },
             "mega": {
               "both": 11.7,
@@ -37470,22 +37470,22 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.7,
-              "fly": 0.695,
-              "ride": 0.695,
-              "none": 0.69
+              "both": 0.65,
+              "fly": 0.645,
+              "ride": 0.645,
+              "none": 0.64
             },
             "neon": {
-              "both": 2.75,
-              "fly": 2.75,
-              "ride": 2.75,
-              "none": 2.775
+              "both": 2.56,
+              "fly": 2.56,
+              "ride": 2.56,
+              "none": 2.58
             },
             "mega": {
-              "both": 10.9,
-              "fly": 10.95,
-              "ride": 10.95,
-              "none": 11.4
+              "both": 10.2,
+              "fly": 10.25,
+              "ride": 10.25,
+              "none": 10.7
             }
           }
         },
@@ -38464,19 +38464,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.25,
+              "both": 0.23,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.67,
+              "both": 0.64,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 2.55,
+              "both": 2.45,
               "fly": null,
               "ride": null,
               "none": null
@@ -39103,16 +39103,16 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.65,
-              "fly": 0.645,
-              "ride": 0.645,
-              "none": 0.64
+              "both": 0.635,
+              "fly": 0.63,
+              "ride": 0.63,
+              "none": 0.625
             },
             "neon": {
-              "both": 1.49,
-              "fly": 1.49,
-              "ride": 1.49,
-              "none": 1.51
+              "both": 1.45,
+              "fly": 1.45,
+              "ride": 1.45,
+              "none": 1.47
             },
             "mega": {
               "both": 5.5,
@@ -40523,19 +40523,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.00675,
+              "both": 0.0065,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.0175,
+              "both": 0.015,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 0.07,
+              "both": 0.06,
               "fly": null,
               "ride": null,
               "none": null
@@ -41610,7 +41610,7 @@
               "none": null
             },
             "mega": {
-              "both": 1.175,
+              "both": 1.15,
               "fly": null,
               "ride": null,
               "none": null
@@ -42521,19 +42521,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.0875,
+              "both": 0.08,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.26,
+              "both": 0.24,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 1.025,
+              "both": 0.94,
               "fly": null,
               "ride": null,
               "none": null
@@ -42947,22 +42947,22 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.98,
-              "fly": 0.975,
-              "ride": 0.975,
-              "none": 0.97
+              "both": 1.025,
+              "fly": 1.02,
+              "ride": 1.02,
+              "none": 1.015
             },
             "neon": {
-              "both": 3.875,
-              "fly": 3.875,
-              "ride": 3.875,
-              "none": 3.9
+              "both": 4,
+              "fly": 4,
+              "ride": 4,
+              "none": 4.025
             },
             "mega": {
-              "both": 15.4,
-              "fly": 15.4,
-              "ride": 15.4,
-              "none": 15.7
+              "both": 15.7,
+              "fly": 15.7,
+              "ride": 15.7,
+              "none": 16
             }
           }
         },
@@ -44793,19 +44793,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.115,
+              "both": 0.095,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.32,
+              "both": 0.285,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 1.25,
+              "both": 1.1,
               "fly": null,
               "ride": null,
               "none": null
@@ -44935,19 +44935,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.83,
+              "both": 0.77,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 2.65,
+              "both": 2.475,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 9.85,
+              "both": 9.25,
               "fly": null,
               "ride": null,
               "none": null
@@ -45726,19 +45726,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.185,
+              "both": 0.18,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.685,
+              "both": 0.66,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 2.65,
+              "both": 2.55,
               "fly": null,
               "ride": null,
               "none": null
@@ -47146,13 +47146,13 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.19,
+              "both": 0.205,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.56,
+              "both": 0.58,
               "fly": null,
               "ride": null,
               "none": null
@@ -47430,21 +47430,21 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.1775,
-              "fly": 0.1725,
-              "ride": 0.1725,
+              "both": 0.185,
+              "fly": 0.18,
+              "ride": 0.18,
               "none": 0.345
             },
             "neon": {
-              "both": 0.7,
-              "fly": 0.7,
-              "ride": 0.7,
+              "both": 0.73,
+              "fly": 0.73,
+              "ride": 0.73,
               "none": 1.425
             },
             "mega": {
-              "both": 2.8,
-              "fly": 2.85,
-              "ride": 2.85,
+              "both": 2.92,
+              "fly": 2.975,
+              "ride": 2.975,
               "none": 5.8
             }
           }
@@ -48353,19 +48353,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.61,
+              "both": 0.6,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 2.36,
+              "both": 2.34,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 9.4,
+              "both": 9.3,
               "fly": null,
               "ride": null,
               "none": null
@@ -48495,19 +48495,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.034,
+              "both": 0.0335,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.1375,
+              "both": 0.135,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 0.55,
+              "both": 0.54,
               "fly": null,
               "ride": null,
               "none": null
@@ -50432,19 +50432,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.0775,
+              "both": 0.0725,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.315,
+              "both": 0.29,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 1.275,
+              "both": 1.175,
               "fly": null,
               "ride": null,
               "none": null
@@ -51852,19 +51852,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.29,
+              "both": 0.265,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.685,
+              "both": 0.65,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 2.3,
+              "both": 2.2,
               "fly": null,
               "ride": null,
               "none": null
@@ -52136,19 +52136,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.22,
+              "both": 0.235,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.62,
+              "both": 0.65,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 2.32,
+              "both": 2.35,
               "fly": null,
               "ride": null,
               "none": null
@@ -52633,19 +52633,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.0625,
+              "both": 0.0585,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.25,
+              "both": 0.235,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 1.025,
+              "both": 0.94,
               "fly": null,
               "ride": null,
               "none": null
@@ -52927,19 +52927,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.2,
+              "both": 0.185,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.73,
+              "both": 0.7,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 2.85,
+              "both": 2.7,
               "fly": null,
               "ride": null,
               "none": null
@@ -53282,19 +53282,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.02,
+              "both": 0.0175,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.08,
+              "both": 0.07,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 0.32,
+              "both": 0.28,
               "fly": null,
               "ride": null,
               "none": null
@@ -53566,19 +53566,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.1,
+              "both": 0.085,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.3,
+              "both": 0.27,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 1.1,
+              "both": 1.025,
               "fly": null,
               "ride": null,
               "none": null
@@ -54773,19 +54773,19 @@
         "amvgg": {
           "baseless": {
             "regular": {
-              "both": 0.034,
+              "both": 0.036,
               "fly": null,
               "ride": null,
               "none": null
             },
             "neon": {
-              "both": 0.1375,
+              "both": 0.145,
               "fly": null,
               "ride": null,
               "none": null
             },
             "mega": {
-              "both": 0.55,
+              "both": 0.58,
               "fly": null,
               "ride": null,
               "none": null
@@ -54979,5 +54979,5 @@
       }
     }
   ],
-  "lastFetchedAt": "2026-12-13T20:29:25.485Z"
+  "lastFetchedAt": "2026-12-16T16:23:48.285Z"
 }
